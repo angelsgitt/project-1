@@ -1,0 +1,29 @@
+#company {
+    font-size: 35px;
+    font-family: 'Raleway', sans-serif;
+    color: white;
+}
+
+nav {
+    background-color: #aa81fc;
+    color: #ffffff;
+}
+
+body {
+    background-color:   #d3caff;
+    color: #000000;
+}
+
+header, footer{
+    background-color: #4C1D95;
+    color: white;
+}
+
+h2 {
+    font-family: 'Montserrat';
+    color:#4C1D95;
+}
+
+p,ul,li,h3 {
+    font-family: sans-serif;
+}
